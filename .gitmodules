@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Hi-Codi/itp-frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Hi-Codi/itp-backend.git
+[submodule "judgeserver"]
+	path = judgeserver
+	url = https://github.com/Hi-Codi/itp-judgeserver.git
